@@ -11471,7 +11471,7 @@
       "daily_cap_gb": null,
       "days": 1,
       "price": 22,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11483,7 +11483,7 @@
       "daily_cap_gb": null,
       "days": 1,
       "price": 30,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11495,7 +11495,7 @@
       "daily_cap_gb": null,
       "days": 1,
       "price": 37,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11507,7 +11507,7 @@
       "daily_cap_gb": null,
       "days": 1,
       "price": 43,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11519,7 +11519,7 @@
       "daily_cap_gb": 9999,
       "days": 1,
       "price": 65,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11531,7 +11531,7 @@
       "daily_cap_gb": null,
       "days": 3,
       "price": 37,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11543,7 +11543,7 @@
       "daily_cap_gb": null,
       "days": 3,
       "price": 51,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11555,7 +11555,7 @@
       "daily_cap_gb": null,
       "days": 3,
       "price": 81,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11567,7 +11567,7 @@
       "daily_cap_gb": null,
       "days": 3,
       "price": 102,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11579,7 +11579,7 @@
       "daily_cap_gb": 9999,
       "days": 3,
       "price": 166,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11591,7 +11591,7 @@
       "daily_cap_gb": null,
       "days": 5,
       "price": 59,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11603,7 +11603,7 @@
       "daily_cap_gb": null,
       "days": 5,
       "price": 72,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11615,7 +11615,7 @@
       "daily_cap_gb": null,
       "days": 5,
       "price": 123,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11627,7 +11627,7 @@
       "daily_cap_gb": null,
       "days": 5,
       "price": 166,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11639,7 +11639,7 @@
       "daily_cap_gb": 9999,
       "days": 5,
       "price": 268,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11651,7 +11651,7 @@
       "daily_cap_gb": null,
       "days": 7,
       "price": 72,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11663,7 +11663,7 @@
       "daily_cap_gb": null,
       "days": 7,
       "price": 94,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11675,7 +11675,7 @@
       "daily_cap_gb": null,
       "days": 7,
       "price": 166,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11687,7 +11687,7 @@
       "daily_cap_gb": null,
       "days": 7,
       "price": 224,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11699,7 +11699,7 @@
       "daily_cap_gb": 9999,
       "days": 7,
       "price": 368,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11711,7 +11711,7 @@
       "daily_cap_gb": null,
       "days": 10,
       "price": 102,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11723,7 +11723,7 @@
       "daily_cap_gb": null,
       "days": 10,
       "price": 130,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11735,7 +11735,7 @@
       "daily_cap_gb": null,
       "days": 10,
       "price": 230,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11747,7 +11747,7 @@
       "daily_cap_gb": null,
       "days": 10,
       "price": 317,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11759,7 +11759,7 @@
       "daily_cap_gb": 9999,
       "days": 10,
       "price": 518,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11771,7 +11771,7 @@
       "daily_cap_gb": null,
       "days": 15,
       "price": 144,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11783,7 +11783,7 @@
       "daily_cap_gb": null,
       "days": 15,
       "price": 195,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11795,7 +11795,7 @@
       "daily_cap_gb": null,
       "days": 15,
       "price": 346,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11807,7 +11807,7 @@
       "daily_cap_gb": null,
       "days": 15,
       "price": 468,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11819,7 +11819,7 @@
       "daily_cap_gb": 9999,
       "days": 15,
       "price": 769,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11831,7 +11831,7 @@
       "daily_cap_gb": null,
       "days": 20,
       "price": 195,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11843,7 +11843,7 @@
       "daily_cap_gb": null,
       "days": 20,
       "price": 252,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11855,7 +11855,7 @@
       "daily_cap_gb": null,
       "days": 20,
       "price": 453,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11867,7 +11867,7 @@
       "daily_cap_gb": null,
       "days": 20,
       "price": 618,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11879,7 +11879,7 @@
       "daily_cap_gb": 9999,
       "days": 20,
       "price": 1022,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
@@ -11891,7 +11891,7 @@
       "daily_cap_gb": null,
       "days": 30,
       "price": 281,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "0.49GB/天",
       "code": "australia/daily-data"
@@ -11903,7 +11903,7 @@
       "daily_cap_gb": null,
       "days": 30,
       "price": 374,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "1.0GB/天",
       "code": "australia/daily-data"
@@ -11915,7 +11915,7 @@
       "daily_cap_gb": null,
       "days": 30,
       "price": 677,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
       "code": "australia/daily-data"
@@ -11927,7 +11927,7 @@
       "daily_cap_gb": null,
       "days": 30,
       "price": 921,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": null,
       "note": "3.0GB/天",
       "code": "australia/daily-data"
@@ -11939,7 +11939,7 @@
       "daily_cap_gb": 9999,
       "days": 30,
       "price": 1524,
-      "network": "Optus",
+      "network": "不限電信商",
       "variant": "標準",
       "note": "標準吃到飽",
       "code": "australia/unlimited"
