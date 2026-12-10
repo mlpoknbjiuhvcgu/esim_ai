@@ -172,7 +172,7 @@ function badgeFor(idx, plan, hotspotOn) {
   const data = plan.data || "";
   if (hotspotOn && data.includes("鈦金")) return { cls: "badge-titanium", label: "📶 鈦金熱點" };
   if (idx === 0) return { cls: "badge-top", label: "👑 最推薦" };
-  if (idx === 1) return { cls: "badge-cheap", label: "💰 最省錢" };
+  if (idx === 1) return { cls: "badge-default", label: "方案 02" };
   if (data.includes("吃到飽")) return { cls: "badge-titanium", label: "⚡ 流量最多" };
   return { cls: "badge-default", label: `方案 0${idx + 1}` };
 }
