@@ -5773,18 +5773,6 @@
     {
       "provider": "去趣chictrip",
       "name": "越南eSIM 1天",
-      "data_gb": 7.0,
-      "daily_cap_gb": null,
-      "days": 1,
-      "price": 48,
-      "network": "不限電信商",
-      "variant": null,
-      "note": "7.0GB/天",
-      "code": "vietnam/daily-data"
-    },
-    {
-      "provider": "去趣chictrip",
-      "name": "越南eSIM 1天",
       "data_gb": 2.0,
       "daily_cap_gb": null,
       "days": 1,
@@ -5792,6 +5780,18 @@
       "network": "不限電信商",
       "variant": null,
       "note": "2.0GB/天",
+      "code": "vietnam/daily-data"
+    },
+    {
+      "provider": "去趣chictrip",
+      "name": "越南eSIM 1天",
+      "data_gb": 7.0,
+      "daily_cap_gb": null,
+      "days": 1,
+      "price": 48,
+      "network": "不限電信商",
+      "variant": null,
+      "note": "7.0GB/天",
       "code": "vietnam/daily-data"
     },
     {
